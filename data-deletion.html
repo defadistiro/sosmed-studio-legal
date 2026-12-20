@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>User Data Deletion — Sosmed Studio</title>
+<style>
+  :root { color-scheme: light; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif; line-height: 1.65; color: #14213d; background: #f5f7fb; }
+  main { max-width: 860px; margin: 0 auto; padding: 48px 22px 72px; }
+  .card { background: #fff; border: 1px solid #e3e8f0; border-radius: 16px; padding: 30px 32px; box-shadow: 0 10px 30px rgba(20,33,61,.06); }
+  h1 { margin: 0 0 8px; font-size: 30px; line-height: 1.2; }
+  h2 { margin: 28px 0 8px; font-size: 20px; }
+  p, li { color: #33415c; }
+  a { color: #0b5cab; }
+  .muted { color: #64748b; font-size: 14px; }
+  .brand { display: inline-flex; align-items: center; gap: 10px; font-weight: 700; color: #14213d; margin-bottom: 18px; text-decoration: none; }
+  .mark { width: 34px; height: 34px; border-radius: 10px; background: linear-gradient(135deg, #1877f2, #7c3aed); display: inline-block; }
+  code { background: #eef2f7; padding: 1px 6px; border-radius: 6px; }
+  footer { margin-top: 24px; color: #64748b; font-size: 13px; text-align: center; }
+</style>
+</head>
+<body>
+<main>
+  <a class="brand" href="index.html"><span class="mark" aria-hidden="true"></span> Sosmed Studio</a>
+  <div class="card">
+    <h1>User Data Deletion</h1>
+    <p class="muted">Last updated: December 20, 2026</p>
+
+    <p>Sosmed Studio stores data only on the user's own computer. We do not store your data on any server, so you can delete it directly from your device.</p>
+
+    <h2>1. Delete local data</h2>
+    <ol>
+      <li>Close the application (press <code>Ctrl+C</code> in the terminal where the App is running).</li>
+      <li>Open the Sosmed Studio folder on your computer.</li>
+      <li>Delete the <code>data/</code> folder (settings, local history, and pending scheduled posts).</li>
+      <li>Delete the <code>logs/</code> folder (application logs).</li>
+      <li>Delete the <code>uploads/</code> folder if it exists (temporary media files).</li>
+      <li>Delete the token files: <code>.env</code> and <code>.tiktok_token.json</code>.</li>
+    </ol>
+    <p>After these steps, no App data remains on your computer.</p>
+
+    <h2>2. Revoke the App's access on each platform</h2>
+    <ul>
+      <li><strong>Facebook / Instagram:</strong> open Facebook → <em>Settings &amp; privacy</em> → <em>Settings</em> → <em>Apps and Websites</em> → select the App (Sosmed Studio) → <em>Remove</em>.</li>
+      <li><strong>TikTok:</strong> open TikTok → <em>Settings and privacy</em> → <em>Security and login</em> → <em>Manage app permissions</em> → remove the App's access.</li>
+    </ul>
+    <p>Revoking access invalidates the stored tokens so the App can no longer access your accounts.</p>
+
+    <h2>3. Content already published</h2>
+    <p>Posts, Reels, Stories, or videos that were already published remain on Facebook, Instagram, or TikTok and must be deleted there (or via the App's delete action where a supported permission is available). Deleting local App data does not remove content from those platforms.</p>
+
+    <h2>4. Request deletion by email</h2>
+    <p>If you contacted us and believe we hold data about you, email <a href="mailto:defadistiro@gmail.com">defadistiro@gmail.com</a> with the subject "Data Deletion Request". We will respond and delete any related data within 30 days.</p>
+  </div>
+  <footer><a href="index.html">Home</a> · <a href="privacy.html">Privacy Policy</a></footer>
+</main>
+</body>
+</html>
