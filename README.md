@@ -1,8 +1,21 @@
 # Sosmed Studio — Legal
 
-Public legal pages for the Sosmed Studio application (Meta App Review):
+Halaman legal publik untuk aplikasi **Sosmed Studio**, dipakai untuk kebutuhan **Meta App Review**.
 
-- [Privacy Policy](https://defadistiro.github.io/sosmed-studio-legal/privacy.html)
-- [User Data Deletion](https://defadistiro.github.io/sosmed-studio-legal/data-deletion.html)
+Halaman yang tersedia (GitHub Pages):
 
-Contact: defadistiro@gmail.com
+- `index.html` — halaman utama legal
+- `privacy.html` — Privacy Policy
+- `data-deletion.html` — User Data Deletion
+
+## Teknologi
+
+HTML statis, di-deploy via GitHub Pages.
+
+## Catatan
+
+Halaman ini harus tetap online dan dapat diakses publik selama aplikasi Sosmed Studio terdaftar di platform Meta.
+
+## Kontak
+
+defadistiro@gmail.com
